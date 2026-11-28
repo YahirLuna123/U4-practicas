@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Practica 2 Programacion Hibrida/Practica 2 Programacion Hibrida.vcxproj" />
+</Solution>
